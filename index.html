@@ -553,31 +553,31 @@
   <section id="groups" aria-labelledby="group-title">
     <div class="wrap group-layout">
       <div class="group-copy">
-        <h2 class="sec-title" id="group-title">Групповая терапия</h2>
+        <h2 class="sec-title" id="group-title">Групповая терапия онлайн</h2>
         <p>В группе можно исследовать, как вы вступаете в отношения с другими людьми: доверяете, заявляете о себе, сближаетесь или отдаляетесь. Здесь появляется возможность замечать свои привычные способы контакта в живом общении с участниками.</p>
-        <p>Я планирую набор в новую терапевтическую группу. Дату начала, расписание и формат встреч уточню позже. Сейчас вы можете сообщить о своём интересе, чтобы мы обсудили детали, когда группа будет формироваться.</p>
-        <p class="group-note">Предварительный интерес ни к чему не обязывает. Подробнее о формате и стоимости – в <a href="#formats">разделе цен</a>.</p>
+        <p>Я планирую набор в новую терапевтическую группу. Встречи будут проходить онлайн. Дату начала и расписание уточню позже. Сейчас вы можете сообщить о своём интересе, чтобы мы обсудили детали, когда группа будет формироваться.</p>
+        <p class="group-note">Предварительный интерес ни к чему не обязывает. Подробнее о формате и стоимости – в <a href="#formats">разделе цен</a>. Чтобы познакомиться с моим подходом, можно <a href="#read">прочитать мои тексты</a>.</p>
       </div>
       <div class="group-form">
         <h3>Узнать о наборе</h3>
         <p>Ответьте на два необязательных вопроса, чтобы мне было проще учесть ваши пожелания.</p>
         <form id="group-interest">
-          <label for="group-format">Какой формат вам удобнее?</label>
+          <label for="group-format">В какие дни вам удобнее встречаться?</label>
           <select id="group-format">
             <option value="">Пока не определился(-ась)</option>
-            <option value="Онлайн">Онлайн</option>
-            <option value="Очно в Набережных Челнах">Очно в Набережных Челнах</option>
-            <option value="Любой формат">Любой формат</option>
+            <option value="Будние дни">Будние дни</option>
+            <option value="Выходные">Выходные</option>
+            <option value="Подойдут любые дни">Подойдут любые дни</option>
           </select>
-          <label for="group-time">Когда вам удобнее встречаться?</label>
+          <label for="group-time">В какое время вам удобнее (по Москве)?</label>
           <select id="group-time">
             <option value="">Пока не определился(-ась)</option>
-            <option value="Будни днём">Будни днём</option>
-            <option value="Будни вечером">Будни вечером</option>
-            <option value="Выходные">Выходные</option>
+            <option value="Утро">Утро</option>
+            <option value="День">День</option>
+            <option value="Вечер">Вечер</option>
             <option value="Готов(-а) подстроиться">Готов(-а) подстроиться</option>
           </select>
-          <a id="group-send" class="btn dark plain" href="https://t.me/persevit?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%D0%B5%20%D0%B2%20%D1%82%D0%B5%D1%80%D0%B0%D0%BF%D0%B5%D0%B2%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D1%83%D1%8E%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%83." rel="noopener noreferrer" target="_blank">Перейти в Telegram с заявкой</a>
+          <a id="group-send" class="btn dark plain" href="https://t.me/persevit?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%D0%B5%20%D0%B2%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%83." rel="noopener noreferrer" target="_blank">Перейти в Telegram с заявкой</a>
         </form>
         <p class="group-privacy">Сайт не сохраняет ответы. В Telegram откроется черновик сообщения, который вы сможете проверить и отправить сами. Не нужно указывать личные переживания или медицинские сведения.</p>
         <p class="group-alt"><a href="https://max.ru/u/f9LHodD0cOLFWyVBUNsO75pQWzEFT7Vb52R_yoRWe3ZuYFs75GjOOVqECag">Предпочитаете MAX? Напишите мне там.</a></p>
@@ -739,10 +739,10 @@
     if(groupForm){
       var groupLink=document.getElementById('group-send');
       function refreshGroupLink(){
-        var lines=["Здравствуйте! Хочу узнать о наборе в терапевтическую группу."];
+        var lines=["Здравствуйте! Хочу узнать о наборе в онлайн-группу."];
         var format=document.getElementById('group-format').value;
         var time=document.getElementById('group-time').value;
-        if(format)lines.push('Предпочтительный формат: '+format);
+        if(format)lines.push('Удобные дни: '+format);
         if(time)lines.push('Удобное время: '+time);
         groupLink.href='https://t.me/persevit?text='+encodeURIComponent(lines.join('\n'));
       }
